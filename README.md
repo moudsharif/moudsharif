@@ -1,4 +1,4 @@
-![Mahmoud Sharif - Aspiring .NET Backend Developer](cover.png)
+![Mahmoud Sharif - Aspiring .NET Backend Developer](Cover.png)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moudsharif/">
