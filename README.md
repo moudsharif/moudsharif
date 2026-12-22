@@ -1,9 +1,4 @@
-<h1 align="center">       Mahmoud Sharif 👋</h1>
-
-<p align="center">
-  <b>Software Engineering Student · C++ · Backend</b>
-</p>
-
+![Mahmoud Sharif - Aspiring .NET Backend Developer](cover.png)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moudsharif/">
