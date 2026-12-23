@@ -6,13 +6,34 @@
 
 ## Engineering Focus
 
-My focus is on C++ and the foundations of software engineering: understanding how programs are structured, how data is represented, and how components work together as systems grow.
+My focus is on C++ and the foundations of software engineering: program structure, data representation, problem solving, and how components work together as systems grow.
 
-- **Programming:** C++, object-oriented programming, STL, templates
-- **Computer science:** Data structures, algorithms, problem solving
-- **Software design:** Modularity, separation of responsibilities, maintainable code
-- **Tools:** Git, GitHub, Visual Studio
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Programming</strong><br />
+      C++ · Object-Oriented Programming<br />
+      STL · Templates
+    </td>
+    <td width="50%" valign="top">
+      <strong>Computer Science</strong><br />
+      Data Structures · Algorithms<br />
+      Problem Solving
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Software Design</strong><br />
+      Modularity · Separation of Responsibilities<br />
+      Maintainable Code
+    </td>
+    <td width="50%" valign="top">
+      <strong>Tools</strong><br />
+      Git · GitHub · Visual Studio
+    </td>
+  </tr>
+</table>
 
 ## Current Study
 
-Studying C# and .NET while continuing to strengthen my foundations in C++ and computer science.
+C# and .NET, alongside continued study of C++ and core computer science concepts.
