@@ -4,7 +4,7 @@
   <strong>SOFTWARE ENGINEERING · C++</strong>
 </p>
 
-I work primarily with C++, building a deeper understanding of programming through problem solving and projects. My focus is on how software is structured: how data is represented, how components interact, and how a codebase can remain understandable as it grows.
+My work so far has centered on C++: problem solving, data structures, object-oriented programming, and building projects from the ground up. I’m interested in the engineering behind software—how data is represented, how components interact, and how a codebase stays understandable as it grows.
 
 ---
 
@@ -27,7 +27,7 @@ A multi-module, console-based C++ application developed from an initial procedur
 
 | Area | Focus |
 |---|---|
-| **Language** | C++ |
+| **Languages** | C++ · C# (currently studying) |
 | **Programming** | Object-oriented programming, STL, templates, file handling |
 | **Computer science** | Data structures, algorithms, problem solving |
 | **Software design** | Modularity, separation of responsibilities, layered organization |
@@ -37,7 +37,7 @@ A multi-module, console-based C++ application developed from an initial procedur
 
 ## Current Direction
 
-Continuing to deepen my C++ and computer science foundations, then applying what I learn in increasingly structured projects. The emphasis is on understanding, implementation, and improving the design—not collecting technologies.
+Building on my C++ and computer science foundations while working through C# and .NET. The goal is to understand how different language and platform ecosystems approach software development, then apply that understanding in increasingly structured projects.
 
 ---
 
