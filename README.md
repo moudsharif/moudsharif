@@ -1,36 +1,44 @@
-![Mahmoud Sharif - Aspiring .NET Backend Developer](Cover.png)
+# Mahmoud Sharif
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/moudsharif/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &nbsp;
-  <a href="https://github.com/moudsharif">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <strong>SOFTWARE ENGINEERING · C++</strong>
 </p>
 
+I work primarily with C++, building a deeper understanding of programming through problem solving and projects. My focus is on how software is structured: how data is represented, how components interact, and how a codebase can remain understandable as it grows.
 
 ---
 
-## 🚀 Featured Project: [Banking System](https://github.com/moudsharif/Bank-Management-System-CPP)
+## Selected Work
 
-## 🛠️ Technical Focus
+### [Bank Management System](https://github.com/moudsharif/Bank-Management-System-CPP)
 
-| | |
+A multi-module, console-based C++ application developed from an initial procedural program into an object-oriented codebase.
+
+- Client and user management with permission-based access
+- Deposits, withdrawals, transfers, and transaction logs
+- ATM workflows and a currency-exchange module
+- Layered organization separating core logic, reusable libraries, and UI
+
+**Engineering note:** This is an educational project, not a production banking system. It currently uses local text files; its documented limitations include no automated test suite and learning-level password handling.
+
+---
+
+## Technical Focus
+
+| Area | Focus |
 |---|---|
-| **Language** | C++ (OOP, templates, STL, file handling) |
-| **Design** | Layered architecture, separation of responsibilities |
-| **Learning** | Data Structures & Algorithms |
+| **Language** | C++ |
+| **Programming** | Object-oriented programming, STL, templates, file handling |
+| **Computer science** | Data structures, algorithms, problem solving |
+| **Software design** | Modularity, separation of responsibilities, layered organization |
 | **Tools** | Git, GitHub, Visual Studio |
 
 ---
 
-## 🌱 Currently
+## Current Direction
 
-- 🔧 Implementing **Linked List** and **Stack** from scratch in C++
-- 🗄️ Next step for the Banking System: replace file storage with **SQLite**
-- 🧪 Learning unit testing so I can test the Core layer properly
+Continuing to deepen my C++ and computer science foundations, then applying what I learn in increasingly structured projects. The emphasis is on understanding, implementation, and improving the design—not collecting technologies.
 
 ---
 
+<sub>Independent work. Continuous engineering practice.</sub>
