@@ -1,24 +1,18 @@
 # Mahmoud Sharif
 
 <p align="center">
-  <img src="Cover.png" alt="Mahmoud Sharif — Software Engineering" width="100%" />
+  <img src="identity.svg" alt="Mahmoud Sharif — Software Engineering, C++" width="100%" />
 </p>
-
-<p align="center">
-  <strong>SOFTWARE ENGINEERING · C++</strong>
-</p>
-
----
 
 ## Engineering Focus
 
-My work centers on C++ and the fundamentals of software development: program structure, data representation, problem solving, and the interaction between components as a codebase grows.
+My focus is on C++ and the foundations of software engineering: understanding how programs are structured, how data is represented, and how components work together as systems grow.
 
 - **Programming:** C++, object-oriented programming, STL, templates
 - **Computer science:** Data structures, algorithms, problem solving
 - **Software design:** Modularity, separation of responsibilities, maintainable code
 - **Tools:** Git, GitHub, Visual Studio
 
-## Current Direction
+## Current Study
 
-Studying C# and .NET while deepening my foundations in C++ and computer science, with an emphasis on understanding the design decisions behind different language and platform ecosystems.
+Studying C# and .NET while continuing to strengthen my foundations in C++ and computer science.
