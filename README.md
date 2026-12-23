@@ -1,5 +1,4 @@
-# Mahmoud Sharif
-
+<!-- Profile identity banner -->
 <p align="center">
   <img src="identity.svg" alt="Mahmoud Sharif — Software Engineering, C++" width="100%" />
 </p>
